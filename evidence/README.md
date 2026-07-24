@@ -14,7 +14,10 @@ Devin Guardian listens for Discord member join, leave, and update events. It cre
 
 These features require the Guild Members intent because Discord does not send the relevant real-time member events without it.
 
-Screenshots demonstrating the member-event records inside Discord will be added to this folder before the application is submitted.
+The public review description intentionally contains no live server screenshots, user
+identifiers, message content, or internal moderation data. The implementation can be
+demonstrated directly to Discord Trust & Safety through a confidential review channel
+if visual confirmation is required.
 
 ## Message Content
 
@@ -29,5 +32,7 @@ Devin Guardian reads message content and attachment metadata to provide:
 
 Interactions alone cannot replace passive moderation because harmful or deleted messages must be evaluated when they are posted or changed, without requiring the author to invoke a command.
 
-Screenshots demonstrating message-safety and audit records inside Discord will be added to this folder before the application is submitted.
-
+The public review description intentionally contains no live server screenshots, user
+identifiers, message content, or internal moderation data. The implementation can be
+demonstrated directly to Discord Trust & Safety through a confidential review channel
+if visual confirmation is required.
